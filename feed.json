@@ -1,5 +1,11 @@
 [
   {
+    "title": "Claude Duet vs Claude Data",
+    "link": "https://analyticalthoughts.substack.com/p/claude-duet-vs-claude-data",
+    "date": "2026-12-02",
+    "subtitle": "The classic Pull vs Push and fundamentally understand the opportunity of where things are moving."
+  },
+  {
     "title": "I Want to Believe 👾",
     "link": "https://analyticalthoughts.substack.com/p/i-want-to-believe",
     "date": "2026-11-24",
@@ -52,11 +58,5 @@
     "link": "https://analyticalthoughts.substack.com/p/are-we-back",
     "date": "2026-05-28",
     "subtitle": "17 months later.. and a deep reflection to 'What happens now?'"
-  },
-  {
-    "title": "What happens now?",
-    "link": "https://analyticalthoughts.substack.com/p/what-happens-now",
-    "date": "2025-01-28",
-    "subtitle": "There’s been so much chatter about LLMs, Generative AI, and data that I’ve had friends, former colleagues, and LinkedIn connections reach out asking: “What happens to data and analytics teams now that"
   }
 ]
