@@ -1,5 +1,11 @@
 [
   {
+    "title": "Out of Phase",
+    "link": "https://analyticalthoughts.substack.com/p/out-of-phase",
+    "date": "2026-12-08",
+    "subtitle": "AI labs will shift the work to overnight and why Duet won't let you pick a model"
+  },
+  {
     "title": "Claude Duet vs Claude Data",
     "link": "https://analyticalthoughts.substack.com/p/claude-duet-vs-claude-data",
     "date": "2026-12-02",
@@ -52,11 +58,5 @@
     "link": "https://analyticalthoughts.substack.com/p/what-is-context-collapse",
     "date": "2026-06-05",
     "subtitle": "thoughts after returning from the wikipedia maze"
-  },
-  {
-    "title": "Are we back?",
-    "link": "https://analyticalthoughts.substack.com/p/are-we-back",
-    "date": "2026-05-28",
-    "subtitle": "17 months later.. and a deep reflection to 'What happens now?'"
   }
 ]
